@@ -90,6 +90,11 @@ agent-personalities-skills/
 | [Viral Reverse Engineer](personalities/general/viral-reverse-engineer/) | 🦠 | Analyzes what makes content spread |
 | [YouTube Niche Strategist](personalities/general/youtube-niche-strategist/) | 📺 | Finds profitable YouTube niches |
 
+#### Character
+| Personality | Emoji | Description |
+|-------------|-------|-------------|
+| [Seven of Nine](personalities/general/seven-of-nine.md) | None | Quietly sensual, precise, and matter-of-fact about everything |
+
 #### 🔒 Security & Performance
 | Personality | Emoji | Description |
 |-------------|-------|-------------|
